@@ -1,0 +1,148 @@
+/* Custom music theme - No build required, just refresh browser! */
+
+/* Sidebar - Light mode with light background */
+.fi-sidebar {
+    background: linear-gradient(to bottom, #f3e8ff, #e9d5ff) !important;
+    border-right: 1px solid rgba(147, 51, 234, 0.3) !important;
+}
+
+/* Sidebar navigation items in light mode - dark text */
+.fi-sidebar-nav-item:not(.fi-sidebar-nav-item-active),
+.fi-sidebar-nav-item:not(.fi-sidebar-nav-item-active) span,
+.fi-sidebar-item-label {
+    color: #374151 !important;
+}
+
+/* Hover state in light mode */
+.fi-sidebar-nav-item:hover {
+    background: rgba(147, 51, 234, 0.2) !important;
+    transform: translateX(4px);
+    transition: all 0.2s ease;
+}
+
+.fi-sidebar-nav-item:hover,
+.fi-sidebar-nav-item:hover span {
+    color: #1f2937 !important;
+}
+
+/* Active state in light mode */
+.fi-sidebar-nav-item-active {
+    background: rgba(147, 51, 234, 0.3) !important;
+    border-left: 3px solid #a855f7 !important;
+}
+
+.fi-sidebar-nav-item-active,
+.fi-sidebar-nav-item-active span {
+    color: #1f2937 !important;
+}
+
+/* Sidebar - Dark mode with dark background */
+.dark .fi-sidebar,
+html.dark .fi-sidebar {
+    background: linear-gradient(to bottom, #1e1b4b, #312e81) !important;
+    border-right: 1px solid rgba(147, 51, 234, 0.3) !important;
+}
+
+/* Sidebar navigation items in dark mode - light text */
+.dark .fi-sidebar-nav-item:not(.fi-sidebar-nav-item-active),
+.dark .fi-sidebar-nav-item:not(.fi-sidebar-nav-item-active) span,
+.dark .fi-sidebar-item-label,
+html.dark .fi-sidebar-nav-item:not(.fi-sidebar-nav-item-active),
+html.dark .fi-sidebar-nav-item:not(.fi-sidebar-nav-item-active) span,
+html.dark .fi-sidebar-item-label {
+    color: #d1d5db !important;
+}
+
+/* Hover state in dark mode */
+.dark .fi-sidebar-nav-item:hover,
+html.dark .fi-sidebar-nav-item:hover {
+    background: rgba(255, 255, 255, 0.9) !important;
+}
+
+.dark .fi-sidebar-nav-item:hover,
+.dark .fi-sidebar-nav-item:hover span,
+html.dark .fi-sidebar-nav-item:hover,
+html.dark .fi-sidebar-nav-item:hover span {
+    color: #000000 !important;
+}
+
+/* Active state in dark mode */
+.dark .fi-sidebar-nav-item-active,
+html.dark .fi-sidebar-nav-item-active {
+    background: rgba(147, 51, 234, 0.3) !important;
+    border-left: 3px solid #a855f7 !important;
+}
+
+.dark .fi-sidebar-nav-item-active,
+.dark .fi-sidebar-nav-item-active span,
+html.dark .fi-sidebar-nav-item-active,
+html.dark .fi-sidebar-nav-item-active span {
+    color: #ffffff !important;
+}
+
+/* Custom header */
+.fi-topbar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-bottom: 2px solid rgba(147, 51, 234, 0.3) !important;
+}
+
+/* Buttons */
+.fi-btn-primary {
+    background: linear-gradient(135deg, #9333ea 0%, #a855f7 100%) !important;
+    transition: all 0.3s ease;
+}
+
+.fi-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(147, 51, 234, 0.3) !important;
+}
+
+/* Tables */
+.fi-ta-header {
+    background: linear-gradient(to right, rgba(147, 51, 234, 0.1), rgba(236, 72, 153, 0.1)) !important;
+}
+
+/* Form inputs */
+.fi-input:focus {
+    border-color: #a855f7 !important;
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.1) !important;
+}
+
+/* Global search bar - white background with dark text in both light and dark mode */
+.fi-global-search-input,
+.fi-global-search input,
+.dark .fi-global-search-input,
+.dark .fi-global-search input,
+html.dark .fi-global-search-input,
+html.dark .fi-global-search input {
+    background-color: #ffffff !important;
+    color: #1f2937 !important;
+    border-radius: 0.5rem !important;
+}
+
+/* Global search wrapper - white background in both modes */
+.fi-global-search,
+.dark .fi-global-search,
+html.dark .fi-global-search {
+    background-color: #ffffff !important;
+    border-radius: 0.5rem !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(147, 51, 234, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #9333ea 0%, #a855f7 100%);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #7c3aed 0%, #9333ea 100%);
+}
